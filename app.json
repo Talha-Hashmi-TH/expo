@@ -1,11 +1,11 @@
 {
   "expo": {
-    "name": "app",
-    "slug": "app",
+    "name": "Student Study Planner",
+    "slug": "student-study-planner",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/images/icon.png",
-    "scheme": "app",
+    "scheme": "studyplanner",
     "userInterfaceStyle": "automatic",
     "ios": {
       "icon": "./assets/expo.icon"
